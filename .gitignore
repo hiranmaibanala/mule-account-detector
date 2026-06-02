@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+env/
+
+# Data files (too large for GitHub)
+data/transactions.csv
+data/accounts.csv
+
+# Models
+models/xgb_model.json
+models/shap_values.csv
+
+# React
+frontend/node_modules/
+frontend/build/
+
+# OS
+.DS_Store
+Thumbs.db
